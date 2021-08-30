@@ -2,7 +2,6 @@
 
 ## O problema ou oportunidade percebida
 
-<<<<<<< HEAD
 Analisando o contexto de como são apresentadas as tarefas na plataforma Moodle (Mackenzie), é notável que há a falta de uma solução automatizada para o gerenciamento destas. Diante disso vimos a oportunidade de começar uma solução capaz de automatizar o gerenciamento das tarefas que se encontram no Moodle (Mackenzie) utilizando os dados do calendário desta plataforma.
 
 ## A razão ou justificativa para esta demanda
@@ -48,6 +47,3 @@ O principal risco está no foco da solução, já que esta está nichada para a 
 ## Canvas
 
 [place holder]
-=======
-[[https://github.com/An-225/NSU/blob/assets/image.png|frame|align=center]]
->>>>>>> 160f7cbeb84e2e48e7f878b5bfeace5a71e39c61
