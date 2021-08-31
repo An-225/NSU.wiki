@@ -46,4 +46,4 @@ O principal risco está no foco da solução, já que esta está nichada para a 
 
 ## Canvas
 
-[[https://github.com/An-225/NSU/blob/assets/image.png%7Calign=center]]
+[[https://github.com/An-225/NSU/blob/assets/image.png|align=center]]
