@@ -26,9 +26,9 @@
 
 ## Equipe
 
-# Nome da equipe: NSU
+### Nome da equipe: NSU
 
-# Tipo de software: Pessoal
+### Tipo de software: Pessoal
 
 - **Aspectos fortes:**
 
