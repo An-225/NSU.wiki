@@ -85,3 +85,14 @@
 * Deve possuir um interface simples
 
 * O usuário pode filtrar os eventos a registrar
+
+
+### Tabela
+
+| Número do requisito |  Descrição          |  Classificação     |   Dependências     |    Esforço   |   Esforço   | Relevância | Risco  |     
+| ------------------- | ------------------- | ------------------ | ------------------ | ------------ | ----------- |----------- | ------ |
+|  Célula de conteúdo |  Célula de conteúdo | Célula de conteúdo | Célula de conteúdo | Célula de    | Célula de   |            |        |
+|  Célula de conteúdo |  Célula de conteúdo | Célula de conteúdo | Célula de conteúdo | Célula de    | Célula de   |            |        |
+
+
+
