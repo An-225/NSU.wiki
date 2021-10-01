@@ -23,3 +23,17 @@
 
 - **Aspectos a serem aperfeiçoados:**
     Esta equipe conta com dois pontos fracos: O primeiro é o processo de decisão, que por muitas vezes acaba por ser demasiadamente demorado. E o segundo é o planejamento, pois ao tentar aproximar tempo e recursos necessários, muitas vezes esta equipe erra.
+
+## Equipe
+
+# Nome da equipe: NSU
+
+# Tipo de software: Pessoal
+
+- **Aspectos fortes:**
+
+    Ao reunir a criatividade do Alesandro, a organização do Nathan e a capacidade de resolução de problemas do Pedro, esta equipe consegue trabalhar muito bem quando possui um objetivo definido. Além de muitas vezes serem capazes de contornarem eventuais adversidades durante o trabalho.
+
+- **Aspectos desafiadores:**
+
+    Esta equipe conta com dois pontos fracos: O primeiro é o processo de decisão, que por muitas vezes acaba por ser demasiadamente demorado. E o segundo é o planejamento, pois ao tentar aproximar tempo e recursos necessários, muitas vezes esta equipe erra.
