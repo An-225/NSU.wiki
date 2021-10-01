@@ -1,6 +1,6 @@
 # TG2 - Levantamento de Requisitos
 
-## Listas de requisistos
+## Listas de requisitos
 
 ### Alessandro
 
