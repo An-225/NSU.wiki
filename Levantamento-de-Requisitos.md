@@ -1,1 +1,71 @@
 # TG2 - Levantamento de Requisitos
+
+## Listas de requisistos
+
+### Alessandro
+
+* O software deve conseguir acessar o calendário pessoal do aluno em sua conta do moodle;
+
+* O software deve possuir foco em produtividade, assim minimizando etapas para a importação e também para a inclusão. 
+
+* O software deve importar as atividades do moodle para si e listá-las em forma de lembretes em um calendário. 
+
+* O software deve aceitar alterações nas suas tarefas e inclusão de novas tarefas
+
+* O software deve aceitar a importação de múltiplas entradas.
+
+### Nathan
+
+* Deve ser capaz de colher a lista de tarefas do Moodle
+
+* Deve ser capaz de atualizar esta lista automaticamente
+
+* Deve ser capaz de emitir alertas sobre entregas próximas ao  fim do prazo
+
+* Deve ser capaz de rodar em segundo plano
+
+* Deve ser capaz de iniciar junto ao sistema
+
+* Deve ser de fácil configuração
+
+* Deve possuir um interface simples
+
+### Pedro
+
+--------------Só gerencia pra outro software-------------
+
+* O usuário pode visualizar o histórico de eventos gerenciados
+
+* O usuário pode visualizar o endereço original do item gerenciado
+
+* O usuário pode visualizar a data do ato de gerenciamento p/ item
+
+* O ato deve ser restrito a gerenciar
+
+* O programa deve ser leve em subcontexto de execução
+
+* O programa deve funcionar com uma página já autêntica, sem armazenamento de info
+
+* O usuário pode reger o funcionamento do programa a sua vontade
+
+--------------Aplicativo de gerenciamento--------------
+
+* O usuário pode visualizar o histórico de últimos eventos 
+gerenciados
+
+* O usuário pode filtrar a visualização dos eventos registrados 
+
+* O usuário pode filtrar os eventos a registrar
+
+* O programa deve funcionar com uma página já autêntica, sem * 
+armazenamento de info
+
+* O retorno deve ser simples e rápido
+
+* Deve haver uma ordenação dos requisitos por prazo restante
+
+* O usuário pode visualizar a data do ato de gerenciamento p/ item
+
+* O usuário pode visualizar o endereço original do item gerenciado
+
+* O usuário pode retirar um registo à mercê de sua vontade
