@@ -92,15 +92,15 @@
 
 ### Especificações (mínimas)
 
-| Identificação       | u-000   |
-| ------------------- | ------- |
-| Nome                | exemplo |
-| Atores              | exemplo |
-| Sumário             | exemplo |
-| Pré-condições       | exemplo |
-| Pós-condições       | exemplo |
-| Pontos de Inclusão  | exemplo |
-| Ponstos de Extenção | exemplo |
+| Identificação      | u-000   |
+| ------------------ | ------- |
+| Nome               | exemplo |
+| Atores             | exemplo |
+| Sumário            | exemplo |
+| Pré-condições      | exemplo |
+| Pós-condições      | exemplo |
+| Pontos de Inclusão | exemplo |
+| Pontos de Extenção | exemplo |
 
 ## Lista final
 
