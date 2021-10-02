@@ -205,18 +205,18 @@
 | Pontos de Inclusão | Nenhum                                      |
 | Pontos de Extenção | Nenhum                                      |
 
-| Identificação      | U - 1011                                                             |
-| ------------------ | -------------------------------------------------------------------- |
-| Nome               | Atualizar tarefas                                                    |
-| Atores             | Nenhum                                                               |
-| Sumário            | Atualiza a lista de tarefas importadas do moodle                     |
-| Pré-condições      | Haver pelo menos um calendário do moodle importado                   |
-| Pós-condições      | Lista de tarefas atualizadas                                         |
-| Pontos de Inclusão | Nenhum                                                               |
-| Pontos de Extenção | Nenhum                                                               |
+| Identificação      | U - 1011                                           |
+| ------------------ | -------------------------------------------------- |
+| Nome               | Atualizar tarefas                                  |
+| Atores             | Nenhum                                             |
+| Sumário            | Atualiza a lista de tarefas importadas do moodle   |
+| Pré-condições      | Haver pelo menos um calendário do moodle importado |
+| Pós-condições      | Lista de tarefas atualizadas                       |
+| Pontos de Inclusão | Nenhum                                             |
+| Pontos de Extenção | Nenhum                                             |
 
 | Identificação      | U - 1100                                                             |
-| ------------------ | -------                                                              |
+| ------------------ | -------------------------------------------------------------------- |
 | Nome               | Verificar deadlines                                                  |
 | Atores             | System task scheduler                                                |
 | Sumário            | Procura tarefas com prazo limite próximos e exibe alertas a respeito |
@@ -226,14 +226,27 @@
 | Pontos de Extenção | Emitir alerta                                                        |
 
 
-## Lista final
+## Lista consolidada
 
-### Tabela
+### Tabela de requisitos
 
-| Número do requisito | Descrição          | Classificação      | Dependências       | Esforço   | Esforço   | Relevância | Risco |
-| ------------------- | ------------------ | ------------------ | ------------------ | --------- | --------- | ---------- | ----- |
-| Célula de conteúdo  | Célula de conteúdo | Célula de conteúdo | Célula de conteúdo | Célula de | Célula de |            |       |
-| Célula de conteúdo  | Célula de conteúdo | Célula de conteúdo | Célula de conteúdo | Célula de | Célula de |            |       |
-
-
-
+| Número do requisito | Descrição         | Classificação | Dependências | Esforço | Relevância | Risco |
+| ------------------- | ----------------- | ------------- | ------------ | ------- | ---------- | ----- |
+| 00000               | gerenciar         | RF            |              | Médio   | Alta       | Alto  |
+| 00001               | independente      | RF            | 00000        | Baixo   | Média      | Médio |
+| 00010               | calendário        | RF            | 00000        | Médio   | Alta       | Alto  |
+| 00011               | filtrar calend    | RF            | 00010        | Médio   | Média      | Baixo |
+| 00100               | exibir tarefa     | RF            | 00000        | Médio   | Alta       | Alto  |
+| 00101               | importar          | RF            | 00000        | Médio   | Alta       | Alto  |
+| 00110               | filtrar import    | RF            | 00101        | Médio   | Média      | Médio |
+| 00111               | alertas           | RF            | 00000        | Baixo   | Alta       | Médio |
+| 01000               | hist              | RF            | 00000        | Baixo   | Baixa      | Baixo |
+| 01001               | atualizar         | RNF           | 00101        | Baixo   | Alta       | Alto  |
+| 01010               | foco              | RNF           |              | Alto    | Alta       | Médio |
+| 01011               | junto sitema      | RNF           |              | Baixo   | Alta       | Médio |
+| 01100               | facil config      | RNF           |              | Alto    | Alta       | Médio |
+| 01101               | interface simples | RNF           |              | Alto    | Alta       | Médio |
+| 01110               | ordenar           | RNF           | 00010        | Baixo   | Média      | Baixo |
+| 01111               | segundop          | RNF           |              | Médio   | Alta       | Alto  |
+| 10000               | desc              | RNF           | depe         | esf     | reve       | risco |
+| 10001               | desc              | RNF           | depe         | esf     | reve       | risco |
