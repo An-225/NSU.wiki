@@ -230,23 +230,21 @@
 
 ### Tabela de requisitos
 
-| Número do requisito | Descrição         | Classificação | Dependências | Esforço | Relevância | Risco |
-| ------------------- | ----------------- | ------------- | ------------ | ------- | ---------- | ----- |
-| 00000               | gerenciar         | RF            |              | Médio   | Alta       | Alto  |
-| 00001               | independente      | RF            | 00000        | Baixo   | Média      | Médio |
-| 00010               | calendário        | RF            | 00000        | Médio   | Alta       | Alto  |
-| 00011               | filtrar calend    | RF            | 00010        | Médio   | Média      | Baixo |
-| 00100               | exibir tarefa     | RF            | 00000        | Médio   | Alta       | Alto  |
-| 00101               | importar          | RF            | 00000        | Médio   | Alta       | Alto  |
-| 00110               | filtrar import    | RF            | 00101        | Médio   | Média      | Médio |
-| 00111               | alertas           | RF            | 00000        | Baixo   | Alta       | Médio |
-| 01000               | hist              | RF            | 00000        | Baixo   | Baixa      | Baixo |
-| 01001               | atualizar         | RNF           | 00101        | Baixo   | Alta       | Alto  |
-| 01010               | foco              | RNF           |              | Alto    | Alta       | Médio |
-| 01011               | junto sitema      | RNF           |              | Baixo   | Alta       | Médio |
-| 01100               | facil config      | RNF           |              | Alto    | Alta       | Médio |
-| 01101               | interface simples | RNF           |              | Alto    | Alta       | Médio |
-| 01110               | ordenar           | RNF           | 00010        | Baixo   | Média      | Baixo |
-| 01111               | segundop          | RNF           |              | Médio   | Alta       | Alto  |
-| 10000               | desc              | RNF           | depe         | esf     | reve       | risco |
-| 10001               | desc              | RNF           | depe         | esf     | reve       | risco |
+| Número do requisito | Descrição                                                                                          | Classificação | Dependências | Esforço | Relevância | Risco |
+| ------------------- | -------------------------------------------------------------------------------------------------- | ------------- | ------------ | ------- | ---------- | ----- |
+| 00001               | O software deve ser capaz de registrar tarefas independentes de um calendário do Moodle            | RF            | 00000        | Baixo   | Alta       | Médio |
+| 00000               | O software deve ser capaz de gerenciar as tarefas (Criar, editar, excluir e completar)             | RF            |              | Médio   | Alta       | Alto  |
+| 00010               | O software deve ser capaz de exibir o calendário e as tarefas atinentes                            | RF            | 00000        | Médio   | Alta       | Alto  |
+| 00100               | O software deve ser capaz de exibir uma tarefa e seus detalhes                                     | RF            | 00000        | Médio   | Alta       | Alto  |
+| 00101               | O software deve ser capaz de importar as atividades do Moodle para si e listá-las em um calendário | RF            | 00000        | Médio   | Alta       | Alto  |
+| 00111               | O software deve ser capaz de emitir alertas sobre entregas próximas ao fim do prazo                | RF            | 00000        | Baixo   | Alta       | Médio |
+| 01001               | O software deve ser capaz de atualizar tarefas importadas  do Moodle automaticamente               | RNF           | 00101        | Baixo   | Alta       | Alto  |
+| 01111               | O software deve ser capaz de rodar em segundo plano                                                | RNF           |              | Médio   | Alta       | Alto  |
+| 01011               | O software deve ser capaz de iniciar junto ao sistema                                              | RNF           |              | Baixo   | Alta       | Médio |
+| 01010               | O software deve possuir foco em produtividade, assim minimizando etapas                            | RNF           |              | Alto    | Alta       | Médio |
+| 01100               | O software deve ser de fácil configuração                                                          | RNF           |              | Alto    | Alta       | Médio |
+| 01101               | O software deve possuir um interface simples                                                       | RNF           |              | Alto    | Alta       | Médio |
+| 00011               | O software deve ser capaz de filtrar a visualização das tarefas registradas                        | RF            | 00010        | Médio   | Média      | Baixo |
+| 01110               | O software deve haver uma ordenação dos requisitos por prazo restante                              | RNF           | 00010        | Baixo   | Média      | Baixo |
+| 00110               | O software deve ser capaz de filtrar as tarefas a serem importadas                                 | RF            | 00101        | Médio   | Média      | Médio |
+| 01000               | O software deve ser capaz de exibir o histórico das últimas tarefas completadas                    | RF            | 00000        | Baixo   | Baixa      | Baixo |
