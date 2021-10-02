@@ -92,7 +92,7 @@
 
 ### Especificações (mínimas)
 
-| Identificação      | u-000   |
+| Identificação      | U - 000 |
 | ------------------ | ------- |
 | Nome               | exemplo |
 | Atores             | exemplo |
@@ -101,6 +101,130 @@
 | Pós-condições      | exemplo |
 | Pontos de Inclusão | exemplo |
 | Pontos de Extenção | exemplo |
+
+| Identificação      | U - 0001                                 |
+| ------------------ | ---------------------------------------- |
+| Nome               | Alterar tarefa                           |
+| Atores             | Aluno                                    |
+| Sumário            | Alterar uma tarefa  já cadastra          |
+| Pré-condições      | Existir pelo menos uma tarefa cadastrada |
+| Pós-condições      | Alterar uma tarefa do sistema            |
+| Pontos de Inclusão | Nenhum                                   |
+| Pontos de Extensão | Nenhum                                   |
+
+| Identificação      | U - 0010                                                             |
+| ------------------ | -------------------------------------------------------------------- |
+| Nome               | Visualizar tarefa                                                    |
+| Atores             | Aluno                                                                |
+| Sumário            | Visualizar mais informação sobre uma tarefa                          |
+| Pré-condições      | Existir pelo menos uma tarefa cadastrada                             |
+| Pós-condições      | Exibir os dados extra sobre a tabela como quando a tarefa foi criada |
+| Pontos de Inclusão | Nenhum                                                               |
+| Pontos de Extensão | Nenhum                                                               |
+
+
+| Identificação      | U - 0011                                                         |
+| ------------------ | ---------------------------------------------------------------- |
+| Nome               | Filtrar tarefas                                                  |
+| Atores             | Nenhum                                                           |
+| Sumário            | Filtrar as tarefas cadastradas no sistema                        |
+| Pré-condições      | visualizar calendário                                            |
+| Pós-condições      | Exibir o calendário filtrado de acordo com as escolha do usuário |
+| Pontos de Inclusão | Nenhum                                                           |
+| Pontos de Extensão | Nenhum                                                           |
+
+
+| Identificação      | U - 0100                         |
+| ------------------ | -------------------------------- |
+| Nome               | Emitir alerta                    |
+| Atores             | Nenhum                           |
+| Sumário            | Emite uma notificação de sistema |
+| Pré-condições      | Verificar deadline               |
+| Pós-condições      | Emitir um alerta                 |
+| Pontos de Inclusão | Nenhum                           |
+| Pontos de Extensão | Nenhum                           |
+
+| Identificação      | U - 0101                                         |
+| ------------------ | ------------------------------------------------ |
+| Nome               | Adicionar Tarefa                                 |
+| Atores             | Aluno                                            |
+| Sumário            | Adiciona uma tarefa pro sistema de gerênciamento |
+| Pré-condições      | Software aberto com espaço livre para tarefa     |
+| Pós-condições      | Tarefa adicionada e passível de gerenciamento    |
+| Pontos de Inclusão | Nenhum                                           |
+| Pontos de Extenção | Nenhum                                           |
+
+| Identificação      | U - 0110                                                              |
+| ------------------ | --------------------------------------------------------------------- |
+| Nome               | Visualizar Calendário                                                 |
+| Atores             | Aluno                                                                 |
+| Sumário            | Exibe o calendário gerênciado com as tarefas registradas e importadas |
+| Pré-condições      | Software aberto e em execução                                         |
+| Pós-condições      | Calendário e tarefas atinentes visíveis na interface                  |
+| Pontos de Inclusão | Atualizar tarefas                                                     |
+| Pontos de Extenção | Filtrar tarefas                                                       |
+
+| Identificação      | U - 0111                                                                                                                          |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| Nome               | Importar calendário do moodle                                                                                                     |
+| Atores             | Aluno                                                                                                                             |
+| Sumário            | Importa, pelo arquivo .ics disponibilizado no link do moodle, informações requisitadas, do calendário e das tarefas já existentes |
+| Pré-condições      | Software aberto, com um link funcional e atualizado, disponibilizado no acesso do calendário em uma conta credênciada do moodle   |
+| Pós-condições      | Calendário gerênciado incrementado das informações e tarefas requisitadas                                                         |
+| Pontos de Inclusão | Nenhum                                                                                                                            |
+| Pontos de Extenção | Filtrar importação                                                                                                                |
+
+| Identificação      | U - 1000                                                               |
+| ------------------ | ---------------------------------------------------------------------- |
+| Nome               | Filtrar Importação                                                     |
+| Atores             | Aluno                                                                  |
+| Sumário            | Filtra a passagem de informações na importação do calendário do moodle |
+| Pré-condições      | Processo de importação iniciado                                        |
+| Pós-condições      | Opções de filtro recebidas e aplicadas como mascara na importação      |
+| Pontos de Inclusão | Nenhum                                                                 |
+| Pontos de Extenção | Nenhum                                                                 |
+
+
+| Identificação      | U - 1001                                             |
+| ------------------ | ---------------------------------------------------- |
+| Nome               | Excluir tarefa                                       |
+| Atores             | Aluno                                                |
+| Sumário            | Exclui uma tarefa existente do calendário            |
+| Pré-condições      | Haver pelo menos uma tarefa registrada no calendário |
+| Pós-condições      | Tarefa selecionada excluída do calendário            |
+| Pontos de Inclusão | Nenhum                                               |
+| Pontos de Extenção | Nenhum                                               |
+
+| Identificação      | U - 1010                                    |
+| ------------------ | ------------------------------------------- |
+| Nome               | Visualizar histórico                        |
+| Atores             | Aluno                                       |
+| Sumário            | Exibe uma relação de tarefas já finalizadas |
+| Pré-condições      | Haver tarefas finalizadas                   |
+| Pós-condições      | Lista de tarefas realizadas exibida         |
+| Pontos de Inclusão | Nenhum                                      |
+| Pontos de Extenção | Nenhum                                      |
+
+| Identificação      | U - 1011                                                             |
+| ------------------ | -------------------------------------------------------------------- |
+| Nome               | Atualizar tarefas                                                    |
+| Atores             | Nenhum                                                               |
+| Sumário            | Atualiza a lista de tarefas importadas do moodle                     |
+| Pré-condições      | Haver pelo menos um calendário do moodle importado                   |
+| Pós-condições      | Lista de tarefas atualizadas                                         |
+| Pontos de Inclusão | Nenhum                                                               |
+| Pontos de Extenção | Nenhum                                                               |
+
+| Identificação      | U - 1100                                                             |
+| ------------------ | -------                                                              |
+| Nome               | Verificar deadlines                                                  |
+| Atores             | System task scheduler                                                |
+| Sumário            | Procura tarefas com prazo limite próximos e exibe alertas a respeito |
+| Pré-condições      | Haver pelo menos uma tarefa no calendário                            |
+| Pós-condições      | Alertas exibidos                                                     |
+| Pontos de Inclusão | Atualizar tarefas                                                    |
+| Pontos de Extenção | Emitir alerta                                                        |
+
 
 ## Lista final
 
