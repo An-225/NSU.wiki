@@ -86,13 +86,30 @@
 
 * O usuário pode filtrar os eventos a registrar
 
+## Casos de uso
+
+### Diagrama
+
+### Especificações (mínimas)
+
+| Identificação       | u-000   |
+| ------------------- | ------- |
+| Nome                | exemplo |
+| Atores              | exemplo |
+| Sumário             | exemplo |
+| Pré-condições       | exemplo |
+| Pós-condições       | exemplo |
+| Pontos de Inclusão  | exemplo |
+| Ponstos de Extenção | exemplo |
+
+## Lista final
 
 ### Tabela
 
-| Número do requisito |  Descrição          |  Classificação     |   Dependências     |    Esforço   |   Esforço   | Relevância | Risco  |     
-| ------------------- | ------------------- | ------------------ | ------------------ | ------------ | ----------- |----------- | ------ |
-|  Célula de conteúdo |  Célula de conteúdo | Célula de conteúdo | Célula de conteúdo | Célula de    | Célula de   |            |        |
-|  Célula de conteúdo |  Célula de conteúdo | Célula de conteúdo | Célula de conteúdo | Célula de    | Célula de   |            |        |
+| Número do requisito | Descrição          | Classificação      | Dependências       | Esforço   | Esforço   | Relevância | Risco |
+| ------------------- | ------------------ | ------------------ | ------------------ | --------- | --------- | ---------- | ----- |
+| Célula de conteúdo  | Célula de conteúdo | Célula de conteúdo | Célula de conteúdo | Célula de | Célula de |            |       |
+| Célula de conteúdo  | Célula de conteúdo | Célula de conteúdo | Célula de conteúdo | Célula de | Célula de |            |       |
 
 
 
