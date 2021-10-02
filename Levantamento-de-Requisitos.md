@@ -92,16 +92,6 @@
 
 ### Especificações (mínimas)
 
-| Identificação      | U - 000 |
-| ------------------ | ------- |
-| Nome               | exemplo |
-| Atores             | exemplo |
-| Sumário            | exemplo |
-| Pré-condições      | exemplo |
-| Pós-condições      | exemplo |
-| Pontos de Inclusão | exemplo |
-| Pontos de Extenção | exemplo |
-
 | Identificação      | U - 0001                                 |
 | ------------------ | ---------------------------------------- |
 | Nome               | Alterar tarefa                           |
