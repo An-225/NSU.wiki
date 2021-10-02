@@ -90,6 +90,8 @@
 
 ### Diagrama
 
+![](use-case-diagram.png)
+
 ### Especificações (mínimas)
 
 | Identificação      | U - 0001                                 |
