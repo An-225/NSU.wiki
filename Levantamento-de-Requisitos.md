@@ -230,7 +230,7 @@
 | 00100               | O software deve ser capaz de exibir uma tarefa e seus detalhes                                     | RF            | 00000        | Médio   | Alta       | Alto  |
 | 00101               | O software deve ser capaz de importar as atividades do Moodle para si e listá-las em um calendário | RF            | 00000        | Médio   | Alta       | Alto  |
 | 00111               | O software deve ser capaz de emitir alertas sobre entregas próximas ao fim do prazo                | RF            | 00000        | Baixo   | Alta       | Médio |
-| 01001               | O software deve ser capaz de atualizar tarefas importadas  do Moodle automaticamente               | RNF           | 00101        | Baixo   | Alta       | Alto  |
+| 01001               | O software deve ser capaz de atualizar tarefas importadas  do Moodle automaticamente               | RF            | 00101        | Baixo   | Alta       | Alto  |
 | 01111               | O software deve ser capaz de rodar em segundo plano                                                | RNF           |              | Médio   | Alta       | Alto  |
 | 01011               | O software deve ser capaz de iniciar junto ao sistema                                              | RNF           |              | Baixo   | Alta       | Médio |
 | 01010               | O software deve possuir foco em produtividade, assim minimizando etapas                            | RNF           |              | Alto    | Alta       | Médio |
