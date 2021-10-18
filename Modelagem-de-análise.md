@@ -14,6 +14,7 @@
 |8. Aluno confirma a alteração  |9. Altera a tarefas selecionada <br> 10. Sistema exibe a confirmação de alteração das tarefas |
 
 |Excluir tarefa| |
+|-|-|
 |1. Aluno abre calendário | 2. Sistema exibe tarefas
 |3.Aluno seleciona tarefa | 4.Sistema mostra opções
 |5.Aluno seleciona opção excluir tarefa | 6.Sistema exibe diálogo de confirmação de exclusão
