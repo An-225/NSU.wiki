@@ -8,7 +8,7 @@
 |3. Aluno seleciona uma tarefa  |4. Sistema mostra as opções|
 |5. Aluno da dois clicks na tarefa  |6. Sistema exibe os dados da tarefa|
 |7. Aluno altera os dados da tarefa  |8. Sistema exibe um diálogo de confirmação da alteração|
-|8. Aluno confirma a alteração  |9. Altera a tarefas selecionada <br> 10. Sistema exibe a confirmação de alteração das tarefas |
+|9. Aluno confirma a alteração  |10. Altera a tarefas selecionada <br> 11. Sistema exibe a confirmação de alteração das tarefas |
 
 |Excluir tarefa| |
 |-|-|
