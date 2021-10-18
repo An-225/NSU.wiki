@@ -25,7 +25,7 @@
 |8.Aluno seleciona e confirma adição da tarefa | 9. Sistema adiciona tarefa no calendário <br> 10. Sistema atualiza calendário com a nova tarefa <br> 11. Sistema retorna ao aluno confirmação de que tarefa foi adicionada <br> 12. Sistema finaliza a operação e volta ao calendário
 
 # Diagrama de sequência
-
+![](https://cdn.discordapp.com/attachments/818198005211594752/899470010878165084/unknown.png)
 
 
 
