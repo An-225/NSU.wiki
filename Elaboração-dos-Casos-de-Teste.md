@@ -10,7 +10,7 @@
 ## Grafo de fluxo de controle
 ![](https://cdn.discordapp.com/attachments/818198005211594752/913552408683094046/unknown.png)
 ![](https://media.discordapp.net/attachments/818198005211594752/913546228388757594/unknown.png)
-![](https://media.discordapp.net/attachments/818198005211594752/913546305631031306/unknown.png?width=1104&height=610)
+![](https://media.discordapp.net/attachments/818198005211594752/913546305631031306/unknown.png)
 
 ## Todos-Caminhos
 ![](https://cdn.discordapp.com/attachments/818198005211594752/913556132390400080/CA.png)
