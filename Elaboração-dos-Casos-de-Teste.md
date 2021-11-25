@@ -1,2 +1,10 @@
+# 🏴 Caixa Preta
+## Tabela de decisão
+![](https://cdn.discordapp.com/attachments/818198005211594752/913551210894745660/unknown.png)
 
-![https://cdn.discordapp.com/attachments/818198005211594752/913551538566361108/unknown.png]
+![](https://cdn.discordapp.com/attachments/818198005211594752/913551538566361108/unknown.png)
+
+# 🏳️ Caixa branca
+## Grafo de fluxo de controle
+![](https://cdn.discordapp.com/attachments/818198005211594752/913552408683094046/unknown.png)
+## Todos-Caminhos
