@@ -9,7 +9,7 @@
 # 🏳️ Caixa branca
 ## Grafo de fluxo de controle
 ![](https://cdn.discordapp.com/attachments/818198005211594752/913552408683094046/unknown.png)
-![](https://media.discordapp.net/attachments/818198005211594752/913546228388757594/unknown.png?width=655&height=910)
+![](https://media.discordapp.net/attachments/818198005211594752/913546228388757594/unknown.png?width=555&height=910)
 
 ## Todos-Caminhos
 ![](https://cdn.discordapp.com/attachments/818198005211594752/913556132390400080/CA.png)
